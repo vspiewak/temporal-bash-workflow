@@ -1,0 +1,6 @@
+.DS_store
+*.db
+
+.idea
+target
+logs
