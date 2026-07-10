@@ -8,6 +8,9 @@ Simple Temporal Bash Workflow running a specified command
 
 # Start temporal server
 
+    temporal server start-dev
+
+    # or with persisted db
     temporal server start-dev --db-filename temporal.db
 
 # Launch a Worker
@@ -20,4 +23,5 @@ Simple Temporal Bash Workflow running a specified command
     --task-queue bash-task-queue \
     --type BashWorkflow \
     --workflow-id my-first-workflow \
-    --input '"sleep 5; echo ok"'
+    --input '"echo 1; echo 2"'
+

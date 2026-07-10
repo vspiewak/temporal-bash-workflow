@@ -5,6 +5,6 @@ import io.temporal.activity.ActivityInterface;
 @ActivityInterface
 public interface BashActivities {
 
-  int execute(String cmd);
+  BashReturn execute(String cmd);
 
 }
