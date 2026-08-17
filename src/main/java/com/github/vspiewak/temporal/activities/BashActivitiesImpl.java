@@ -1,9 +1,11 @@
 package com.github.vspiewak.temporal;
 
 import io.temporal.activity.Activity;
+import io.temporal.spring.boot.ActivityImpl;
 import lombok.SneakyThrows;
 import lombok.extern.slf4j.Slf4j;
 import org.slf4j.MDC;
+import org.springframework.stereotype.Component;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
@@ -11,6 +13,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Slf4j
+@Component
+@ActivityImpl(taskQueues = "DefaultTaskQueue")
 public class BashActivitiesImpl implements BashActivities {
 
   @Override

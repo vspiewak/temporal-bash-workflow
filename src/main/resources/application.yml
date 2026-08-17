@@ -1,0 +1,12 @@
+spring:
+
+  application.name: temporal-bash-workflow
+
+  temporal:
+    connection:
+      target: 127.0.0.1:7233
+    namespace: default
+    workers:
+      - task-queue: DefaultTaskQueue
+    workers-auto-discovery:
+      packages: com.github.vspiewak.temporal

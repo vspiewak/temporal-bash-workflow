@@ -2,6 +2,7 @@ package com.github.vspiewak.temporal;
 
 import io.temporal.activity.ActivityOptions;
 import io.temporal.failure.ApplicationFailure;
+import io.temporal.spring.boot.WorkflowImpl;
 import io.temporal.workflow.Workflow;
 import org.slf4j.Logger;
 import org.slf4j.MDC;
@@ -9,6 +10,7 @@ import org.slf4j.MDC;
 import java.time.Duration;
 import java.util.List;
 
+@WorkflowImpl(taskQueues = "DefaultTaskQueue")
 public class BashWorkflowImpl implements BashWorkflow {
 
   private static final Logger log = Workflow.getLogger(BashWorkflowImpl.class);
