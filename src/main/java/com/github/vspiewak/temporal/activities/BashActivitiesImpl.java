@@ -1,4 +1,4 @@
-package com.github.vspiewak.temporal;
+package com.github.vspiewak.temporal.activities;
 
 import io.temporal.activity.Activity;
 import io.temporal.spring.boot.ActivityImpl;

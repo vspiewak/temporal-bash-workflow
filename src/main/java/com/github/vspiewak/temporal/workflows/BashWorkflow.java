@@ -1,4 +1,4 @@
-package com.github.vspiewak.temporal;
+package com.github.vspiewak.temporal.workflows;
 
 import io.temporal.failure.ApplicationFailure;
 import io.temporal.workflow.WorkflowInterface;

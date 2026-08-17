@@ -1,5 +1,7 @@
-package com.github.vspiewak.temporal;
+package com.github.vspiewak.temporal.workflows;
 
+import com.github.vspiewak.temporal.activities.BashActivities;
+import com.github.vspiewak.temporal.activities.BashReturn;
 import io.temporal.activity.ActivityOptions;
 import io.temporal.failure.ApplicationFailure;
 import io.temporal.spring.boot.WorkflowImpl;
